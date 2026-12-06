@@ -1,0 +1,8 @@
+{
+  "appId": "com.paradisio.cityhub",
+  "appName": "ParadisioCityHub",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
